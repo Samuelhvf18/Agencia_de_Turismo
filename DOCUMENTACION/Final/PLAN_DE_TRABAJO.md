@@ -1,7 +1,7 @@
 # Andinist Bolivia · Plan de mejora del informe
 4 de diciembre de 2026 · 8 fases · 48 tareas
 
-**Estado inicial** — Ninguna fase ejecutada. El [Excel de seguimiento](Revision_Andinist.xlsx) conserva los estados vigentes. Los números de abajo son los ID de la hoja Tareas.
+**Avance al 4 de diciembre** — Fase 1 publicada. Ocho tareas resueltas. La tarea 7 requiere cotejar el esquema con una instalación migrada directamente por Laravel. El [Excel de seguimiento](Revision_Andinist.xlsx) conserva los estados vigentes. Los números de abajo son los ID de la hoja Tareas.
 
 ## Indicaciones prioritarias del docente · 4 de diciembre de 2026
 
@@ -80,7 +80,7 @@ Actualizar contenido, tablas y figuras. Incluir 2.4, separar UML y UWE, incorpor
 3. Consultar el [PDF de referencia de VERSO](Referencias/VERSO.pdf) en cada fase. Conservar su autoría y mantenerlo separado de la entrega. Usar su organización como guía. Redactar contenido propio con los datos de Andinist Bolivia. Para hechos técnicos contrastar implementación, migraciones y pruebas. Para estructura seguir la consigna docente.
 4. Aplicar las mejoras directamente al Word y actualizar los anexos relacionados. Evitar mencionar ramas, repositorios, VERSO o el plan dentro del informe académico. Mantener el alcance documental.
 5. Verificar los cambios. En el Excel registrar estado, fecha, archivo, sección y evidencia por ID. Actualizar también Pendientes BD cuando corresponda. Justificar No aplica. Dejar en curso lo que falte comprobar.
-6. Guardar un commit por fase en SAAAAA, verificar la publicación y comunicar enlaces, tareas resueltas y pendientes. Mantener este plan y el seguimiento separados de la entrega académica.
+6. Al terminar cada fase, actualizar y publicar juntos Informe_Final_Andinist_Bolivia.docx (editable) e Informe_Final_Andinist_Bolivia.pdf. Regenerar la paginación del índice del diccionario y del Excel v7 si cambia. Guardar un commit por fase en SAAAAA, verificar la publicación y comunicar enlaces, tareas resueltas y pendientes. Mantener este plan y el seguimiento separados de la entrega académica.
 
 ## Mapa de ejecución
 
