@@ -3,6 +3,76 @@
 
 **Estado inicial** — Ninguna fase ejecutada. El [Excel de seguimiento](Revision_Andinist.xlsx) conserva los estados vigentes. Los números de abajo son los ID de la hoja Tareas.
 
+## Indicaciones prioritarias del docente · 4 de diciembre de 2026
+
+Aplicarlas desde la primera edición. Prevalecen sobre VERSO y las sugerencias anteriores. Estos controles amplían las 48 tareas y conservan sus ID. Actualizar también la hoja Docente al cerrar cada fase. Los campos de las fichas son una propuesta adaptable.
+
+### D01 · Arial 12 en todo el informe
+
+Fase Todas · 7–8 · Tareas 32, 35, 48
+
+Aplicar desde cada fase a portada, títulos, cuerpo, índices, tablas, notas, referencias y anexos. Revisar también las etiquetas de diagramas editables. Redibujar o dividir los ilegibles y registrar excepciones de imágenes sin original. Es una indicación del docente.
+
+### D02 · APA 7 integral
+
+Fase Todas · 7–8 · Tareas 34–39
+
+Revisar márgenes, interlineado, sangrías, paginación, títulos, tablas, figuras, citas y referencias. Respetar las indicaciones expresas del docente sobre fuente, estructura y problemática.
+
+### D03 · Casos normales en 5.3.1.2
+
+Fase 2 y 3 · Tareas 25, 28
+
+Presentar los 11 diagramas UML convencionales con actores, límite del sistema y relaciones justificadas. Conservar include y extend cuando correspondan. Reservar los estereotipos específicos de UWE para su apartado en fase 3.
+
+### D04 · Tabla debajo de cada caso de uso
+
+Fase 2 y 7 · Tareas 25, 35
+
+Propuesta de ficha editable por diagrama con filas o fichas por caso. Incluir ID, nombre, actor, objetivo, precondiciones, flujo principal, alternativas, excepciones, postcondición y RF/HU. Usar la plantilla docente si aparece. Colocar tras la figura y su nota, numerar e indexar.
+
+### D05 · Mejorar la introducción
+
+Fase 4 · Tareas 40, 41
+
+Partir de la operación de Andinist Bolivia, describir la dificultad de coordinar reservas y recursos, explicar el propósito, alcance y aporte de IO II. Adelantar cómo se evaluó el sistema sin afirmar resultados no comprobados.
+
+### D06 · Tres antecedentes de intentos similares
+
+Fase 4 · Tareas 40
+
+Seleccionar tres proyectos previos reales que hayan intentado resolver un problema comparable. Documentar autor, año, contexto, objetivo, solución, resultado o limitación y diferencia con Andinist. Citar fuentes verificables y cerrar con una síntesis.
+
+### D07 · Problemática en texto continuo
+
+Fase 4 · Tareas 41
+
+Redactar el cuerpo de 3.1 como un solo párrafo sin negrillas, listas ni subtítulos internos. Integrar situación, causas, efectos y afectados. Mantener la pregunta de investigación en 3.2.
+
+### D08 · Justificación legal independiente
+
+Fase 4 · Tareas 41
+
+Incluir 2.4 después de la justificación social. Verificar normativa boliviana pertinente en fuentes oficiales, citar disposiciones y explicar su relación con turismo, datos personales, menores y consentimiento. Distinguir obligaciones, diseño y cumplimiento demostrado.
+
+### D09 · Reformular el objetivo general
+
+Fase 4 y 8 · Tareas 41, 46
+
+Expresar en infinitivo qué sistema se desarrolla, para quién, qué procesos integra y con qué finalidad. Alinear con el problema, el alcance y el apoyo a decisiones operativas.
+
+### D10 · Objetivos específicos funcionales con IO II
+
+Fase 4, 5, 6 y 8 · Tareas 20, 45, 46
+
+Expresar funciones observables del sistema en infinitivo. Incluir gestión de reservas y recursos, estimación de espera y rechazo mediante colas, proyección de retención mediante Markov, cálculo de reposición mediante EOQ y propuesta de asignaciones para revisión humana. Contrastar cada función con implementación, requisitos, evidencia y conclusiones.
+
+### D11 · Verificar los índices
+
+Fase 7 y 8 · Tareas 1–5, 21
+
+Actualizar contenido, tablas y figuras. Incluir 2.4, separar UML y UWE, incorporar fichas y anexos. Verificar títulos, niveles, enlaces y páginas contra Word y PDF tras el cambio de fuente.
+
 ## Cómo ejecutar «haz la fase N»
 
 1. Leer este plan, el Excel vigente y la última versión del informe en DOCUMENTACION/Final de SAAAAA. Ejecutar únicamente las fases solicitadas. Si se pide una fase adelantada, avanzar lo independiente y registrar las dependencias.
@@ -93,6 +163,8 @@ Anteponer una frase sobre el objeto. Repetir cabeceras y señalar continuación 
 
 ## Fase 2. UML y arquitectura
 
+Ejecutar aquí D03 y D04 de la tarea 25. Cerrar esa tarea en fase 3 tras comprobar las dos series.
+
 Actualizar modelo lógico y físico. Contrastar secuencias y colaboraciones. Integrar las actividades en diseño. Modelar reserva, pago y salida y revisar los demás módulos cuando tengan estados reales. Mantener Markov. Separar despliegue, MVC y correo opcional con Spring Boot.
 
 **Resultado esperado** — Insertar figuras legibles con estética StarUML, conservar editables y comprobar mensajes, cardinalidades y márgenes.
@@ -157,11 +229,11 @@ Ordenar contenido, navegación, proceso y presentación alrededor de Reservar to
 
 **Resultado esperado** — Conectar cada pantalla con su acción y revisar la vista integrada. Evitar duplicar diagramas equivalentes.
 
-### Tarea 25 · P2 · 17–27
+### Tarea 25 · P1 · 17–27
 
 Hay 11 casos con estereotipos según el texto. M07b amplía M07. VERSO separa UML y UWE.
 
-Incluir leyenda de estereotipos y relación actor–objetivo. Revisar include y extend. Mantener una sola serie si satisface la consigna. Añadir versión UML independiente solo si la piden.
+Fase 2. Insertar UML convencional y fichas en 5.3.1.2. Fase 3. Conservar los casos UWE aparte y verificar correspondencia, actores y relaciones. Ver D03 y D04 en la hoja Docente.
 
 ### Tarea 28 · P2 · 61–76
 
@@ -182,6 +254,8 @@ Existen paquetes generales, por sprint y una vista integrada de reserva.
 Distinguir organización del software, planificación y modelos UWE. Si se exige paquete UWE general, agrupar contenido, navegación, proceso y presentación con dependencias justificadas.
 
 ## Fase 4. Investigación y redacción académica
+
+Aplicar D05 a D10 y actualizar los objetivos antes de elaborar la matriz de trazabilidad.
 
 Contrastar la guía docente antes de resolver el salto del capítulo 3 al 5. Investigar tres antecedentes comparables, justificar el aporte, revisar costos y sustentar el tratamiento de datos personales con fuentes aplicables.
 
@@ -205,17 +279,17 @@ Harris figura como reedición de 1990 de un trabajo de 1913.
 
 Verificar edición y cita con ambas fechas si corresponde. Revisar cursivas, DOI, títulos y autor institucional. Diferenciar material propio, adaptado y reproducido en las notas.
 
-### Tarea 40 · P2 · 5–6
+### Tarea 40 · P1 · 5–6
 
 VERSO compara tres antecedentes de proyectos. Aquí predominan institución y problema.
 
-Añadir antecedentes comparables con fuente, contexto, función, limitación y aporte aplicable. Cerrar con la diferencia concreta de coordinar plazas, equipo y personal.
+Añadir antecedentes comparables con fuente, contexto, función, limitación y aporte aplicable. Cerrar con la diferencia concreta de coordinar plazas, equipo y personal. Ver D06 en la hoja Docente.
 
-### Tarea 41 · P2 · 5–10
+### Tarea 41 · P1 · 5–10
 
 VERSO separa importancia, aporte y justificación legal. Aquí hay justificación técnica, económica y social.
 
-Explicitar beneficiarios y aporte medible. Incorporar apartado de tratamiento de datos de menores, salud, ubicación y consentimiento con fuentes aplicables verificadas. No afirmar cumplimiento sin evidencia.
+En fase 4 aplicar D05–D10. Incorporar introducción, problemática continua sin negrillas, justificación legal y objetivos funcionales con IO II. Explicitar beneficiarios y aporte medible. Incorporar apartado de tratamiento de datos de menores, salud, ubicación y consentimiento con fuentes aplicables verificadas. No afirmar cumplimiento sin evidencia.
 
 ### Tarea 42 · P2 · 7–8
 
@@ -259,11 +333,11 @@ Desarrollar colas M/M/c/K, Markov, EOQ y asignación. Para cada modelo explicar 
 
 **Resultado esperado** — Recalcular un ejemplo por modelo y contrastar con la implementación. Identificar datos ilustrativos y decisiones que requieren aprobación humana.
 
-### Tarea 45 · P2 · 80–85
+### Tarea 45 · P1 · 80–85
 
 El informe ya desarrolla colas, Markov, EOQ y asignación.
 
-Revisar subíndices en ecuaciones editables, unidades y conversión de días a horas. Mostrar un cálculo reproducible por modelo, supuestos y decisión. Identificar datos ilustrativos y aprobación humana.
+Revisar subíndices en ecuaciones editables, unidades y conversión de días a horas. Mostrar un cálculo reproducible por modelo, supuestos y decisión. Identificar datos ilustrativos y aprobación humana. Ver D10 en la hoja Docente.
 
 ## Fase 7. APA 7, estructura e índices
 
@@ -275,7 +349,7 @@ Aplicar la plantilla institucional y APA 7. Conservar logo y nombres comprobados
 
 Faltan listas de tablas y figuras. VERSO las separa en III–VII.
 
-Crear dos listas automáticas con número, título y página. Incluir anexos. El inventario inicial contiene 95 rótulos de tabla y 86 de figura. Recontar tras editar.
+Crear dos listas automáticas con número, título y página. Incluir anexos. El inventario inicial contiene 95 rótulos de tabla y 86 de figura. Recontar tras editar. Ver D11 en la hoja Docente.
 
 ### Tarea 2 · P1 · 2–3
 
@@ -301,11 +375,11 @@ Faltan asignatura y fecha completa. VERSO identifica materia. El docente consign
 
 Confirmar curso, código si existe, docente, nombres y fecha. Incorporar Andinist Bolivia al título o subtítulo. Mantener logo y semestre si la facultad los pide.
 
-### Tarea 32 · P2 · 1–4
+### Tarea 32 · P1 · 1–4
 
 Carta, numeración continua desde portada, cuerpo TNR 12, doble espacio, alineación izquierda y sangría de 1,27 cm ya están configurados. Portada con márgenes superior 2,26 e inferior 0,71 cm.
 
-Si rige APA estudiantil, regularizar a 2,54 cm y ajustar espacios para una sola portada. Conservar excepciones institucionales documentadas. Evitar copiar la paginación romana por costumbre.
+Aplicar Arial 12 en todo el informe por indicación docente. Si rige APA estudiantil, regularizar a 2,54 cm y ajustar espacios para una sola portada. Conservar excepciones institucionales documentadas. Evitar copiar la paginación romana por costumbre. Ver D01 y D02 en la hoja Docente.
 
 ### Tarea 33 · P2 · 4
 
@@ -319,11 +393,11 @@ Introducción salta de estilo Título 1 a 3. Se usan cinco niveles numerados.
 
 Corregir jerarquía sin saltos. Si se exige APA estricta, adaptar los niveles 4 y 5 al formato en línea y revisar numeración. Si hay guía institucional, seguir su estructura.
 
-### Tarea 35 · P2 · Todo el informe
+### Tarea 35 · P1 · Todo el informe
 
 Hay 160 estructuras de tabla de Word. Incluyen fichas RF/RNF y fragmentos. Solo 95 tienen rótulo de tabla.
 
-Clasificar fichas como formularios o tablas citables. Usar secuencias y referencias automáticas por familia. Conservar número en negrita y título en cursiva arriba, notas necesarias abajo y pocas líneas horizontales.
+Clasificar fichas como formularios o tablas citables. Usar secuencias y referencias automáticas por familia. Conservar número en negrita y título en cursiva arriba, notas necesarias abajo y pocas líneas horizontales. Ver D04 en la hoja Docente.
 
 ### Tarea 36 · P2 · 163–165
 
@@ -353,13 +427,13 @@ Relacionar los seis objetivos con resultados y límites. Revisar cada página, m
 
 La paginación cambiará al insertar listas y nuevos modelos.
 
-Actualizar campos, exportar PDF con marcadores y probar enlaces al inicio, mitad y final de cada lista. Buscar referencias rotas. Entregar Word y PDF equivalentes con fecha de revisión.
+Actualizar campos, exportar PDF con marcadores y probar enlaces al inicio, mitad y final de cada lista. Buscar referencias rotas. Entregar Word y PDF equivalentes con fecha de revisión. Ver D11 en la hoja Docente.
 
-### Tarea 46 · P2 · 10–11 y 86–87
+### Tarea 46 · P1 · 10–11 y 86–87
 
 Hay seis objetivos específicos y conclusiones agrupadas. VERSO deja solo títulos en su p. 129.
 
-Conservar el desarrollo propio. Relacionar cada objetivo con evidencia, resultado y límite. Priorizar recomendaciones con responsable y criterio de cierre.
+Conservar el desarrollo propio. Relacionar cada objetivo con evidencia, resultado y límite. Priorizar recomendaciones con responsable y criterio de cierre. Ver D09 y D10 en la hoja Docente.
 
 ### Tarea 48 · P3 · Word y PDF
 
